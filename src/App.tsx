@@ -13,11 +13,25 @@ import DriveWorkflowSlide from './slides/DriveWorkflowSlide';
 import ValueSlide from './slides/ValueSlide';
 import ClientHandoffSlide from './slides/ClientHandoffSlide';
 
+// ── Team Playbook / UAT SOP Section ─────────────────────────────────────────
+import UATTitleSlide from './slides/UATTitleSlide';
+import UATWeeklyRhythmSlide from './slides/UATWeeklyRhythmSlide';
+import UATOverviewSOPSlide from './slides/UATOverviewSOPSlide';
+import UATInitiateSOPSlide from './slides/UATInitiateSOPSlide';
+import UATBriefWorkflowSlide from './slides/UATBriefWorkflowSlide';
+import UATPipelineSOPSlide from './slides/UATPipelineSOPSlide';
+import UATTeamSOPSlide from './slides/UATTeamSOPSlide';
+import UATAlertsOveragesSlide from './slides/UATAlertsOveragesSlide';
+import UATClientFilterSOPSlide from './slides/UATClientFilterSOPSlide';
+import UATFieldFormsSOPSlide from './slides/UATFieldFormsSOPSlide';
+import UATQuickRefSlide from './slides/UATQuickRefSlide';
+
 const SLIDES = [
+  // ── Part I: System Handover ─────────────────────────────────────────────
   TitleSlide,               // 01 — Opening
   ArchitectureSlide,        // 02 — System blueprint
-  MorningEmailSlide,        // 03 — 6 AM email kickoff
-  FilteredDashboardSlide,   // 04 — What the team sees when they click their dashboard link
+  MorningEmailSlide,        // 03 — 10 AM email kickoff
+  FilteredDashboardSlide,   // 04 — Team's filtered personal dashboard
   SmartProductionFormsSlide, // 05 — Check-in / check-out forms (vid + photo)
   DataEngineSlide,          // 06 — Automations & integrations
   DashboardViewsSlide,      // 07 — All 6 dashboard views overview
@@ -27,6 +41,19 @@ const SLIDES = [
   DriveWorkflowSlide,       // 11 — Drive → Dashboard upload flow
   ValueSlide,               // 12 — ROI & token cost breakdown
   ClientHandoffSlide,       // 13 — Ownership transfer
+
+  // ── Part II: Team Playbook / SOP ────────────────────────────────────────
+  UATTitleSlide,            // 14 — Playbook title: "How We Run It"
+  UATWeeklyRhythmSlide,     // 15 — Weekly SOP: Mon→Fri rhythm
+  UATOverviewSOPSlide,      // 16 — View 1: Overview daily pulse check
+  UATInitiateSOPSlide,      // 17 — View 2: Initiate / ScopeGrid
+  UATBriefWorkflowSlide,    // 18 — Initiate: ClientBriefCard + approval workflow
+  UATPipelineSOPSlide,      // 19 — View 3: Pipeline Kanban SOP
+  UATTeamSOPSlide,          // 20 — View 4: Team workload & capacity SOP
+  UATAlertsOveragesSlide,   // 21 — Views 5+6: Alerts + Overages SOP
+  UATClientFilterSOPSlide,  // 22 — Power feature: Client filter
+  UATFieldFormsSOPSlide,    // 23 — Field team: Check-in / check-out SOP
+  UATQuickRefSlide,         // 24 — Cheat sheet: all views + golden rules
 ];
 
 export default function App() {
