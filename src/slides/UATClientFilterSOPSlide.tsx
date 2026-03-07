@@ -35,7 +35,7 @@ export default function UATClientFilterSOPSlide() {
                     <motion.div
                         initial={{ opacity: 0, y: 10 }}
                         animate={{ opacity: 1, y: 0 }}
-                        className="inline-block text-secondary text-xs font-bold tracking-widest uppercase bg-secondary/10 border border-secondary/30 px-4 py-1.5 rounded-full mb-5"
+                        className="inline-block text-secondary text-xs font-bold tracking-widest uppercase bg-secondary/10 border border-secondary/30 px-4 py-1.5 rounded-full mb-3"
                     >
                         Power Feature — Client Filter
                     </motion.div>
@@ -44,13 +44,13 @@ export default function UATClientFilterSOPSlide() {
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.1 }}
-                        className="text-[48px] font-black leading-tight tracking-tight mb-5"
+                        className="text-[36px] font-black leading-tight tracking-tight mb-3"
                     >
                         ZOOM INTO<br />
                         <span className="text-transparent bg-clip-text bg-gradient-to-r from-secondary to-primary">ONE CLIENT<br />ACROSS THE<br />WHOLE SYSTEM</span>
                     </motion.h2>
 
-                    <div className="space-y-3 mb-6">
+                    <div className="space-y-2 mb-4">
                         {steps.map((s, i) => (
                             <motion.div
                                 key={s.num}

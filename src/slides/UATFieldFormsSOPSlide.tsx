@@ -25,7 +25,7 @@ function PhoneForm({ title, badge, badgeColor, fields, submitLabel, submitColor,
                 <div className="text-[9px] text-muted/80 mt-0.5">BMW Tygervalley · 10 Mar 2026</div>
             </div>
 
-            <div className="p-4 space-y-3">
+            <div className="p-3 space-y-2">
                 {fields.map((f) => (
                     <div key={f.label}>
                         <div className="text-[8px] font-semibold uppercase tracking-wider text-muted/70 mb-1">{f.label}</div>
@@ -81,7 +81,7 @@ export default function UATFieldFormsSOPSlide() {
                     <motion.div
                         initial={{ opacity: 0, y: 10 }}
                         animate={{ opacity: 1, y: 0 }}
-                        className="inline-block text-blue-400 text-xs font-bold tracking-widest uppercase bg-blue-400/10 border border-blue-400/30 px-4 py-1.5 rounded-full mb-5"
+                        className="inline-block text-blue-400 text-xs font-bold tracking-widest uppercase bg-blue-400/10 border border-blue-400/30 px-4 py-1.5 rounded-full mb-3"
                     >
                         Field Team SOP
                     </motion.div>
@@ -90,7 +90,7 @@ export default function UATFieldFormsSOPSlide() {
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.1 }}
-                        className="text-[44px] font-black leading-tight tracking-tight mb-5"
+                        className="text-[36px] font-black leading-tight tracking-tight mb-3"
                     >
                         TWO FORMS.<br />
                         <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-primary">5 SECONDS<br />EACH.</span>
@@ -100,14 +100,14 @@ export default function UATFieldFormsSOPSlide() {
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         transition={{ delay: 0.18 }}
-                        className="text-sm text-muted leading-relaxed mb-5"
+                        className="text-sm text-muted leading-relaxed mb-3"
                     >
                         The morning email includes a unique link for each crew member. No password. No login. Click → fill → submit. Devyn sees it instantly on the dashboard.
                     </motion.p>
 
-                    <div className="space-y-2.5">
+                    <div className="space-y-1.5">
                         {[
-                            { icon: Mail, color: 'text-primary', label: '10:00 SAST', detail: 'Morning email arrives with your shoot details + check-in link. Token expires at midnight.' },
+                            { icon: Mail, color: 'text-primary', label: '6:00 SAST', detail: 'Morning email arrives with your shoot details + check-in link. Token expires at midnight.' },
                             { icon: Smartphone, color: 'text-secondary', label: 'On Arrival', detail: 'Open link → tap Check-In. Pre-filled with client estimate if available. Adjust vehicles, submit.' },
                             { icon: Camera, color: 'text-blue-400', label: 'Photographer note', detail: '"Client said X vehicles" badge appears if the client submitted their estimate form. You can still override.' },
                             { icon: Video, color: 'text-[#10B981]', label: 'Videographer note', detail: 'No estimate badge for video shoots. Fill vehicles expected, vehicles ready, and any delay notes.' },

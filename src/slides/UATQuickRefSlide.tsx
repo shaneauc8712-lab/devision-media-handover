@@ -76,7 +76,7 @@ export default function UATQuickRefSlide() {
                     <motion.div
                         initial={{ opacity: 0, y: 10 }}
                         animate={{ opacity: 1, y: 0 }}
-                        className="inline-block text-success text-xs font-bold tracking-widest uppercase bg-success/10 border border-success/30 px-4 py-1.5 rounded-full mb-5"
+                        className="inline-block text-success text-xs font-bold tracking-widest uppercase bg-success/10 border border-success/30 px-4 py-1.5 rounded-full mb-3"
                     >
                         Quick Reference Card
                     </motion.div>
@@ -85,20 +85,20 @@ export default function UATQuickRefSlide() {
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.1 }}
-                        className="text-[48px] font-black leading-tight tracking-tight mb-5"
+                        className="text-[40px] font-black leading-tight tracking-tight mb-3"
                     >
                         THE<br />
                         <span className="text-transparent bg-clip-text bg-gradient-to-r from-success to-secondary">CHEAT<br />SHEET</span>
                     </motion.h2>
 
-                    <div className="grid grid-cols-2 gap-2.5">
+                    <div className="grid grid-cols-2 gap-2">
                         {quickRef.map((item, i) => (
                             <motion.div
                                 key={item.view}
                                 initial={{ opacity: 0, scale: 0.92 }}
                                 animate={{ opacity: 1, scale: 1 }}
                                 transition={{ delay: 0.18 + i * 0.06 }}
-                                className={`border rounded-xl px-3.5 py-3 ${item.bg}`}
+                                className={`border rounded-xl px-3 py-2 ${item.bg}`}
                             >
                                 <div className="flex items-center gap-2 mb-1.5">
                                     <item.icon size={12} className={item.color} />
@@ -115,7 +115,7 @@ export default function UATQuickRefSlide() {
                 </div>
 
                 {/* Right — keyboard shortcuts + golden rules */}
-                <div className="pt-12">
+                <div className="pt-4">
                     {/* Keyboard shortcuts */}
                     <motion.div
                         initial={{ opacity: 0, y: 10 }}

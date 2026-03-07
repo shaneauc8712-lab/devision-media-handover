@@ -63,7 +63,7 @@ function DayCard({ day, label, color, dotColor, icon, actions, delay }: typeof d
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay }}
-            className={`border rounded-2xl p-5 flex flex-col gap-3 ${color}`}
+            className={`border rounded-2xl p-3.5 flex flex-col gap-2 ${color}`}
         >
             <div className="flex items-center gap-2">
                 <div className={`w-6 h-6 rounded-full ${dotColor}/20 border border-current flex items-center justify-center shrink-0`} style={{ borderColor: dotColor.replace('bg-', '') }}>
@@ -74,11 +74,11 @@ function DayCard({ day, label, color, dotColor, icon, actions, delay }: typeof d
                     <div className="text-sm font-bold leading-none">{label}</div>
                 </div>
             </div>
-            <ul className="space-y-1.5">
+            <ul className="space-y-1">
                 {actions.map((a, i) => (
                     <li key={i} className="flex items-start gap-2">
                         <CheckCircle2 size={10} className="text-muted/50 mt-0.5 shrink-0" />
-                        <span className="text-[11px] text-muted leading-snug">{a}</span>
+                        <span className="text-[10px] text-muted leading-snug">{a}</span>
                     </li>
                 ))}
             </ul>
@@ -95,7 +95,7 @@ export default function UATWeeklyRhythmSlide() {
                     <motion.div
                         initial={{ opacity: 0, y: 10 }}
                         animate={{ opacity: 1, y: 0 }}
-                        className="inline-block text-primary text-xs font-bold tracking-widest uppercase bg-primary/10 border border-primary/30 px-4 py-1.5 rounded-full mb-6"
+                        className="inline-block text-primary text-xs font-bold tracking-widest uppercase bg-primary/10 border border-primary/30 px-4 py-1.5 rounded-full mb-4"
                     >
                         Devyn's SOP
                     </motion.div>
@@ -104,7 +104,7 @@ export default function UATWeeklyRhythmSlide() {
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.1 }}
-                        className="text-[52px] font-black leading-tight tracking-tight mb-6"
+                        className="text-[42px] font-black leading-tight tracking-tight mb-4"
                     >
                         YOUR<br />
                         <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">WEEKLY<br />RHYTHM</span>
@@ -114,7 +114,7 @@ export default function UATWeeklyRhythmSlide() {
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         transition={{ delay: 0.2 }}
-                        className="text-sm text-muted leading-relaxed mb-8"
+                        className="text-sm text-muted leading-relaxed mb-5"
                     >
                         The system handles all the admin. Your job is to run four intentional touchpoints per week — and the dashboard tells you exactly what needs attention.
                     </motion.p>
@@ -135,7 +135,7 @@ export default function UATWeeklyRhythmSlide() {
                 </div>
 
                 {/* Right — day cards 2×2 */}
-                <div className="grid grid-cols-2 gap-4 pt-2">
+                <div className="grid grid-cols-2 gap-3 pt-2">
                     {days.map((d, i) => (
                         <DayCard key={d.day} {...d} delay={0.15 + i * 0.1} />
                     ))}

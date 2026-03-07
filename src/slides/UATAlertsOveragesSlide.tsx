@@ -56,7 +56,7 @@ export default function UATAlertsOveragesSlide() {
                     <motion.div
                         initial={{ opacity: 0, y: 10 }}
                         animate={{ opacity: 1, y: 0 }}
-                        className="inline-block text-destructive text-xs font-bold tracking-widest uppercase bg-destructive/10 border border-destructive/30 px-4 py-1.5 rounded-full mb-4"
+                        className="inline-block text-destructive text-xs font-bold tracking-widest uppercase bg-destructive/10 border border-destructive/30 px-4 py-1.5 rounded-full mb-2"
                     >
                         View 5 — Alerts
                     </motion.div>
@@ -65,7 +65,7 @@ export default function UATAlertsOveragesSlide() {
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.1 }}
-                        className="text-[40px] font-black leading-tight tracking-tight mb-4"
+                        className="text-[34px] font-black leading-tight tracking-tight mb-2"
                     >
                         ACT ON<br />
                         <span className="text-transparent bg-clip-text bg-gradient-to-r from-destructive to-yellow-400">WHAT<br />MATTERS</span>
@@ -75,7 +75,7 @@ export default function UATAlertsOveragesSlide() {
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         transition={{ delay: 0.18 }}
-                        className="text-[12px] text-muted leading-relaxed mb-4"
+                        className="text-[12px] text-muted leading-relaxed mb-2"
                     >
                         Alerts are sorted by severity. Resolve Critical items the same day. Warnings by end of week. Info items are FYI.
                     </motion.p>
@@ -85,7 +85,7 @@ export default function UATAlertsOveragesSlide() {
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         transition={{ delay: 0.25 }}
-                        className="flex gap-2 mb-4"
+                        className="flex gap-2 mb-2"
                     >
                         {[
                             { label: 'Critical', count: 2, color: 'text-destructive', bg: 'bg-destructive/10 border-destructive/30' },
@@ -100,14 +100,14 @@ export default function UATAlertsOveragesSlide() {
                     </motion.div>
 
                     {/* Alert cards */}
-                    <div className="space-y-2">
+                    <div className="space-y-1.5">
                         {alerts.map((alert, i) => (
                             <motion.div
                                 key={alert.label}
                                 initial={{ opacity: 0, x: -8 }}
                                 animate={{ opacity: 1, x: 0 }}
                                 transition={{ delay: 0.3 + i * 0.09 }}
-                                className={`border rounded-xl px-3.5 py-3 ${alert.bgColor} ${alert.borderColor}`}
+                                className={`border rounded-xl px-3 py-2 ${alert.bgColor} ${alert.borderColor}`}
                             >
                                 <div className="flex items-start justify-between gap-2">
                                     <div className="flex items-start gap-2">
@@ -138,7 +138,7 @@ export default function UATAlertsOveragesSlide() {
                         initial={{ opacity: 0, y: 10 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.05 }}
-                        className="inline-block text-pink-400 text-xs font-bold tracking-widest uppercase bg-pink-400/10 border border-pink-400/30 px-4 py-1.5 rounded-full mb-4"
+                        className="inline-block text-pink-400 text-xs font-bold tracking-widest uppercase bg-pink-400/10 border border-pink-400/30 px-4 py-1.5 rounded-full mb-2"
                     >
                         View 6 — Overages
                     </motion.div>
@@ -147,7 +147,7 @@ export default function UATAlertsOveragesSlide() {
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.15 }}
-                        className="text-[40px] font-black leading-tight tracking-tight mb-4"
+                        className="text-[34px] font-black leading-tight tracking-tight mb-2"
                     >
                         NEVER LEAVE<br />
                         <span className="text-transparent bg-clip-text bg-gradient-to-r from-pink-400 to-primary">MONEY ON<br />THE TABLE</span>
@@ -157,7 +157,7 @@ export default function UATAlertsOveragesSlide() {
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         transition={{ delay: 0.22 }}
-                        className="text-[12px] text-muted leading-relaxed mb-4"
+                        className="text-[12px] text-muted leading-relaxed mb-2"
                     >
                         When a client receives more content than their package allows, the system calculates the overage cost and flags it. You invoice — the system tracks it.
                     </motion.p>
@@ -167,7 +167,7 @@ export default function UATAlertsOveragesSlide() {
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         transition={{ delay: 0.3 }}
-                        className="flex gap-2 mb-4"
+                        className="flex gap-2 mb-2"
                     >
                         {[
                             { label: 'Revenue at Risk', val: 'R3,750', color: 'text-destructive', bg: 'bg-destructive/10 border-destructive/40', icon: DollarSign },

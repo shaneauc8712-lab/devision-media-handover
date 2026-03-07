@@ -32,7 +32,7 @@ export default function UATPipelineSOPSlide() {
                     <motion.div
                         initial={{ opacity: 0, y: 10 }}
                         animate={{ opacity: 1, y: 0 }}
-                        className="inline-block text-[#10B981] text-xs font-bold tracking-widest uppercase bg-[#10B981]/10 border border-[#10B981]/30 px-4 py-1.5 rounded-full mb-5"
+                        className="inline-block text-[#10B981] text-xs font-bold tracking-widest uppercase bg-[#10B981]/10 border border-[#10B981]/30 px-4 py-1.5 rounded-full mb-3"
                     >
                         View 3 — Pipeline
                     </motion.div>
@@ -41,7 +41,7 @@ export default function UATPipelineSOPSlide() {
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.1 }}
-                        className="text-[48px] font-black leading-tight tracking-tight mb-5"
+                        className="text-[40px] font-black leading-tight tracking-tight mb-3"
                     >
                         TRACK<br />
                         <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#10B981] to-secondary">EVERY<br />PIECE OF<br />CONTENT</span>
@@ -51,12 +51,12 @@ export default function UATPipelineSOPSlide() {
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         transition={{ delay: 0.2 }}
-                        className="text-sm text-muted leading-relaxed mb-5"
+                        className="text-sm text-muted leading-relaxed mb-3"
                     >
                         5 stages from brief to posted. Drag-and-drop cards as work progresses. The board shows who owns what and which items are behind.
                     </motion.p>
 
-                    <div className="space-y-2.5">
+                    <div className="space-y-2">
                         {tips.map((tip, i) => (
                             <motion.div
                                 key={tip.label}

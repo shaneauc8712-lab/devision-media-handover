@@ -69,7 +69,7 @@ export default function UATBriefWorkflowSlide() {
                     <motion.div
                         initial={{ opacity: 0, y: 10 }}
                         animate={{ opacity: 1, y: 0 }}
-                        className="inline-block text-primary text-xs font-bold tracking-widest uppercase bg-primary/10 border border-primary/30 px-4 py-1.5 rounded-full mb-5"
+                        className="inline-block text-primary text-xs font-bold tracking-widest uppercase bg-primary/10 border border-primary/30 px-4 py-1.5 rounded-full mb-3"
                     >
                         Initiate → Client Brief
                     </motion.div>
@@ -78,16 +78,16 @@ export default function UATBriefWorkflowSlide() {
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.1 }}
-                        className="text-[44px] font-black leading-tight tracking-tight mb-5"
+                        className="text-[36px] font-black leading-tight tracking-tight mb-3"
                     >
                         BRIEF<br />
                         <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">APPROVAL<br />WORKFLOW</span>
                     </motion.h2>
 
                     {/* Approval pipeline */}
-                    <div className="mb-6">
-                        <div className="text-[10px] text-muted font-bold uppercase tracking-wider mb-2.5">4-Stage Approval Track</div>
-                        <div className="space-y-1.5">
+                    <div className="mb-3">
+                        <div className="text-[10px] text-muted font-bold uppercase tracking-wider mb-2">4-Stage Approval Track</div>
+                        <div className="space-y-1">
                             {stages.map((s, i) => (
                                 <motion.div
                                     key={s.key}
@@ -112,7 +112,7 @@ export default function UATBriefWorkflowSlide() {
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         transition={{ delay: 0.5 }}
-                        className="flex items-start gap-3 bg-primary/5 border border-primary/20 rounded-xl px-4 py-3"
+                        className="flex items-start gap-3 bg-primary/5 border border-primary/20 rounded-xl px-3 py-2"
                     >
                         <Sparkles size={14} className="text-primary mt-0.5 shrink-0" />
                         <div>
@@ -125,7 +125,7 @@ export default function UATBriefWorkflowSlide() {
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         transition={{ delay: 0.6 }}
-                        className="mt-3 flex items-start gap-3 bg-card border border-border rounded-xl px-4 py-3"
+                        className="mt-2 flex items-start gap-3 bg-card border border-border rounded-xl px-3 py-2"
                     >
                         <User size={14} className="text-secondary mt-0.5 shrink-0" />
                         <div>
@@ -138,7 +138,7 @@ export default function UATBriefWorkflowSlide() {
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         transition={{ delay: 0.7 }}
-                        className="mt-3 flex items-start gap-3 bg-success/5 border border-success/20 rounded-xl px-4 py-3"
+                        className="mt-2 flex items-start gap-3 bg-success/5 border border-success/20 rounded-xl px-3 py-2"
                     >
                         <Send size={14} className="text-success mt-0.5 shrink-0" />
                         <div>
@@ -188,7 +188,7 @@ export default function UATBriefWorkflowSlide() {
                     </div>
 
                     {/* Video cards */}
-                    <div className="p-4 space-y-3">
+                    <div className="p-3 space-y-2">
                         <VideoCard num={1} title="Certified Pre-Owned Spotlight" delay={0.35} />
                         <VideoCard num={2} title="Behind the Service Bay" delay={0.45} />
                     </div>

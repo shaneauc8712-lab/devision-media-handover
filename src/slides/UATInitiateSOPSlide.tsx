@@ -25,7 +25,7 @@ export default function UATInitiateSOPSlide() {
                     <motion.div
                         initial={{ opacity: 0, y: 10 }}
                         animate={{ opacity: 1, y: 0 }}
-                        className="inline-block text-secondary text-xs font-bold tracking-widest uppercase bg-secondary/10 border border-secondary/30 px-4 py-1.5 rounded-full mb-5"
+                        className="inline-block text-secondary text-xs font-bold tracking-widest uppercase bg-secondary/10 border border-secondary/30 px-4 py-1.5 rounded-full mb-3"
                     >
                         View 2 — Initiate
                     </motion.div>
@@ -34,13 +34,13 @@ export default function UATInitiateSOPSlide() {
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.1 }}
-                        className="text-[48px] font-black leading-tight tracking-tight mb-5"
+                        className="text-[40px] font-black leading-tight tracking-tight mb-3"
                     >
                         PLAN THE<br />
                         <span className="text-transparent bg-clip-text bg-gradient-to-r from-secondary to-primary">MONTH'S<br />CONTENT</span>
                     </motion.h2>
 
-                    <div className="space-y-3 mb-6">
+                    <div className="space-y-2 mb-4">
                         {steps.map((s, i) => (
                             <motion.div
                                 key={s.num}

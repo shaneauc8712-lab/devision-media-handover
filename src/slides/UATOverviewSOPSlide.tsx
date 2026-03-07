@@ -52,7 +52,7 @@ export default function UATOverviewSOPSlide() {
                     <motion.div
                         initial={{ opacity: 0, y: 10 }}
                         animate={{ opacity: 1, y: 0 }}
-                        className="inline-block text-primary text-xs font-bold tracking-widest uppercase bg-primary/10 border border-primary/30 px-4 py-1.5 rounded-full mb-5"
+                        className="inline-block text-primary text-xs font-bold tracking-widest uppercase bg-primary/10 border border-primary/30 px-4 py-1.5 rounded-full mb-3"
                     >
                         View 1 — Overview
                     </motion.div>
@@ -61,7 +61,7 @@ export default function UATOverviewSOPSlide() {
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.1 }}
-                        className="text-[48px] font-black leading-tight tracking-tight mb-5"
+                        className="text-[40px] font-black leading-tight tracking-tight mb-3"
                     >
                         YOUR<br />
                         <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">DAILY<br />PULSE CHECK</span>
@@ -71,12 +71,12 @@ export default function UATOverviewSOPSlide() {
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         transition={{ delay: 0.2 }}
-                        className="text-sm text-muted leading-relaxed mb-6"
+                        className="text-sm text-muted leading-relaxed mb-4"
                     >
                         Open this first every morning. Four KPI cards tell you if operations are healthy — no digging required.
                     </motion.p>
 
-                    <div className="space-y-2.5">
+                    <div className="space-y-2">
                         {scanItems.map((item, i) => (
                             <motion.div
                                 key={item.label}
@@ -98,7 +98,7 @@ export default function UATOverviewSOPSlide() {
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         transition={{ delay: 0.6 }}
-                        className="mt-5 flex items-center gap-2 text-[11px] text-muted bg-card border border-border rounded-xl px-4 py-2.5"
+                        className="mt-3 flex items-center gap-2 text-[11px] text-muted bg-card border border-border rounded-xl px-4 py-2.5"
                     >
                         <Clock size={12} className="text-secondary shrink-0" />
                         <span>Switch between <strong className="text-foreground/80">7 / 30 / 90-day</strong> timeframes at the top right of the view to track trends over time.</span>

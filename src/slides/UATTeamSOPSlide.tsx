@@ -24,7 +24,7 @@ export default function UATTeamSOPSlide() {
                     <motion.div
                         initial={{ opacity: 0, y: 10 }}
                         animate={{ opacity: 1, y: 0 }}
-                        className="inline-block text-yellow-400 text-xs font-bold tracking-widest uppercase bg-yellow-400/10 border border-yellow-400/30 px-4 py-1.5 rounded-full mb-5"
+                        className="inline-block text-yellow-400 text-xs font-bold tracking-widest uppercase bg-yellow-400/10 border border-yellow-400/30 px-4 py-1.5 rounded-full mb-3"
                     >
                         View 4 — Team
                     </motion.div>
@@ -33,7 +33,7 @@ export default function UATTeamSOPSlide() {
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.1 }}
-                        className="text-[48px] font-black leading-tight tracking-tight mb-5"
+                        className="text-[40px] font-black leading-tight tracking-tight mb-3"
                     >
                         WHO'S<br />
                         <span className="text-transparent bg-clip-text bg-gradient-to-r from-yellow-400 to-primary">AT RISK<br />OF BURNING<br />OUT?</span>
@@ -43,12 +43,12 @@ export default function UATTeamSOPSlide() {
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         transition={{ delay: 0.2 }}
-                        className="text-sm text-muted leading-relaxed mb-5"
+                        className="text-sm text-muted leading-relaxed mb-3"
                     >
                         The Team view is your capacity radar. Every crew member's quota usage, queue depth, and turnaround time is visible at a glance.
                     </motion.p>
 
-                    <div className="space-y-3">
+                    <div className="space-y-2">
                         {actionItems.map((item, i) => (
                             <motion.div
                                 key={i}
@@ -105,7 +105,7 @@ export default function UATTeamSOPSlide() {
                                 initial={{ opacity: 0, x: -5 }}
                                 animate={{ opacity: 1, x: 0 }}
                                 transition={{ delay: 0.3 + i * 0.09 }}
-                                className={`grid grid-cols-[2fr_2fr_1fr_1fr_1fr] gap-0 px-4 py-3 items-center border-l-2 ${member.borderColor} ${member.bgColor} hover:brightness-110 transition-all cursor-pointer`}
+                                className={`grid grid-cols-[2fr_2fr_1fr_1fr_1fr] gap-0 px-4 py-2 items-center border-l-2 ${member.borderColor} ${member.bgColor} hover:brightness-110 transition-all cursor-pointer`}
                             >
                                 {/* Name */}
                                 <div className="flex items-center gap-2">
